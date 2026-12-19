@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0
+
+- Telegram, behind the owner's remote switch: a welcome picture once per device (TV: QR; phone: tap or Join) and a Telegram floating button on the main grid. Adds `raw.githubusercontent.com` to the hosts to read the switch.
+
 ## 0.5.0
 
 - Pantalla propia con la UI nueva del framework: `screen()`/`screenEvent()` que devuelven un `Scaffold` con una barra de pestañas por grupo (Todos, Deportes, Entretenimiento, Noticias, Películas, Infantil, Educación — solo los que tienen canales) y una rejilla de logos; al tocar un canal se reproduce con el mismo `resolve`. Adaptativo: teléfono/escritorio con rejilla, TV con canales redondos y foco D-pad. Los ajustes (opción de señal, comprobar la señal, actualizar la parrilla, vaciar la caché) viven dentro de la pantalla, y hay búsqueda por nombre. El código se reorganizó en `src/` y un build con esbuild produce `plugin.js`. El SDK empacado sube a apiVersion 30 y el manifest declara `screen` (apiVersion 14, necesita Kino 0.9.74 o posterior). La reproducción (deportes y regionales) no cambia, y los canales siguen apareciendo en la pestaña global "En vivo".

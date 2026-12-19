@@ -1,7 +1,7 @@
 {
   "id": "cablevisionhd",
   "name": "CablevisionHD",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "apiVersion": 19,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -14,7 +14,8 @@
     "cablevisionhd.com",
     "www.cablevisionhd.com",
     "deportes.ksdjugfssddeports.com",
-    "regionales.saohgdassregions.com"
+    "regionales.saohgdassregions.com",
+    "raw.githubusercontent.com"
   ],
   "capabilities": [
     "channels",

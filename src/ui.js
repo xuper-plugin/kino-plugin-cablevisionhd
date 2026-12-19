@@ -1,6 +1,7 @@
 // CablevisionHD -- the plugin's own screen (apiVersion 14+): tabs per group + a flat grid of channel logos.
 // screen(ctx) returns a Scaffold widget tree; screenEvent(ev) updates its state. Tapping a channel plays it through resolve().
 import { t, twin } from "./i18n.js";
+import { tgOpen, tgPlainHome, tgDecorate, tgHandle } from "./telegram.js";
 import { allChannels, usedGroups, inGroup, GROUP, fold, settingsStatus, action } from "./site.js";
 
 const ROUTES = ["main", "search", "settings"];
@@ -149,7 +150,8 @@ export async function screen(ctx) {
     }
     const list = await allChannels();
     if (name === "search") return searchView({ list, query: typeof state.q === "string" ? state.q : "", device: c.device });
-    return mainView({ list, tab: typeof state.tab === "string" ? state.tab : "all", device: c.device });
+    // Telegram (owner's remote switch, src/telegram.js): the floating button and the welcome (in place of the main grid) on the main grid only
+    return tgDecorate(mainView({ list, tab: typeof state.tab === "string" ? state.tab : "all", device: c.device }), c);
   } catch (_) {
     return errorView();
   }
@@ -175,6 +177,8 @@ const events = {
 
 export async function screenEvent(ev) {
   const e = ev && typeof ev === "object" ? ev : {};
+  if (e.name === "open") return tgOpen({}, e, { id: "cablevisionhd", allowWelcome: tgPlainHome(e) });
+  if (e.name === "tgJoin") return tgHandle(e);
   const handler = Object.hasOwn(events, e.name) ? events[e.name] : null;
   if (!handler) return null;
   try {
