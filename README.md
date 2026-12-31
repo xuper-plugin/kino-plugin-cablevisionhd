@@ -9,7 +9,7 @@ películas, infantil y más (unos 70 canales), con una **pantalla propia** y en 
 
 ## Instalar
 
-En Kino: **Ajustes ▸ Plugins ▸ Agregar**, y pega:
+En Kino: **Plugins ▸ Agregar plugins ▸ +** (en la TV, **Ajustes ▸ Plugins ▸ +**), y pega:
 
 ```
 xuper-plugin/kino-plugin-cablevisionhd
@@ -20,7 +20,7 @@ Hace falta porque las señales salen de dos servidores del sitio que cambian de 
 
 ## Qué trae
 
-- **Pantalla propia de CablevisionHD** (se abre desde el menú): una barra de pestañas por grupo (Todos, Deportes, Entretenimiento,
+- **Pantalla propia de CablevisionHD** (se abre desde el botón **Plugins**): una barra de pestañas por grupo (Todos, Deportes, Entretenimiento,
   Noticias, Películas, Infantil, Educación, 24/7 — solo los que tengan canales) y una **rejilla de logos**. Al tocar un canal se reproduce.
   Adaptativa: rejilla en teléfono/escritorio, canales redondos con foco de control remoto en la TV.
 - **La pestaña En vivo de Kino** con los mismos canales y la búsqueda por nombre (los canales también salen en la búsqueda global de Kino).
