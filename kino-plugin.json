@@ -5,6 +5,7 @@
   "apiVersion": 19,
   "entry": "plugin.js",
   "icon": "icon.png",
+  "screenshots": ["previews/1.jpg", "previews/2.jpg", "previews/3.jpg"],
   "description": "TV en vivo de CablevisionHD: unos 70 canales de deportes, entretenimiento, noticias, películas, infantil y educación, con pantalla propia (pestañas por grupo, búsqueda y ajustes) y varias opciones de señal por canal.",
   "author": "xuper-plugin",
   "homepage": "https://github.com/xuper-plugin/kino-plugin-cablevisionhd",
